@@ -15,6 +15,28 @@ As the code is written to accompany the book, I don't intend to add
 new features. However, bug reports are welcome, and you should feel
 free to fork and modify the code.
 
+## UFM fracture simulation UI (PyQt5)
+
+A lightweight desktop tool for exploring UFM-inspired interactions is available in `src/ufm_ui.py`. It allows you to:
+
+- Generate synthetic natural fractures with custom spacing, strike distribution, and length ranges.
+- Input hydraulic fracturing parameters (net pressure, viscosity, stress anisotropy, etc.).
+- Simulate probable interaction modes (activation, crossing, turning, damped) and visualize the geometry.
+
+To try it out:
+
+1. Install Python 3.10+ and the UI dependencies:
+
+   ```bash
+   pip install -r requirements-ufm.txt
+   ```
+
+2. Launch the UI:
+
+   ```bash
+   python -m src.ufm_ui
+   ```
+
 ## License
 
 MIT License
